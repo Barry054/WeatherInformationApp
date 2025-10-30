@@ -1,0 +1,46 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+/* City input field */
+/* Overall background */
+.root {
+    -fx-background-color: white; /* clean white background */
+}
+
+/* City input field */
+.text-field {
+    -fx-background-color: white;      /* white background */
+    -fx-text-fill: #2e7d32;           /* dark green text */
+    -fx-font-size: 16px;
+    -fx-padding: 8px;
+    -fx-border-color: #2e7d32;        /* green border */
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+/* Fetch button */
+.button {
+    -fx-background-color: #2e7d32;    /* green button */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+/* Toggle button for units (Celsius/Fahrenheit) */
+.toggle-button {
+    -fx-background-color: #66bb6a;    /* lighter green */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+.toggle-button:selected {
+    -fx-background-color: #388e3c;    /* darker green when selected */
+}
+
+/* Labels (city, temperature, etc.) */
+.label {
+    -fx-text-fill: #2e7d32;           /* dark green */
+    -fx-font-size: 16px;
+}
